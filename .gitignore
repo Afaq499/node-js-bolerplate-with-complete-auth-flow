@@ -1,0 +1,8 @@
+npm-debug.log
+.DS_Store
+dist/
+node_modules/
+deploy/
+yarn.lock
+package-lock.json
+config.bat
